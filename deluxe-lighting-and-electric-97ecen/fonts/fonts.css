@@ -1,0 +1,7 @@
+/* editorial pairing: self-hosted, licences in this folder. Use the variables below; do not add other fonts. */
+@font-face{font-family:"Fraunces";src:url("Fraunces-Regular.woff2") format("woff2");font-weight:300 500;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("Fraunces-SemiBold.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("Inter-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("Inter-Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("Inter-SemiBold.woff2") format("woff2");font-weight:600 800;font-style:normal;font-display:swap}
+:root{--font-display:"Fraunces",Georgia,"Times New Roman",serif;--font-text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--font-mono:ui-monospace,"SFMono-Regular",Menlo,monospace}
