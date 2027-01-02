@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#123f8a">
+<title>Serge's Air Conditioning, Inc. — residential and commercial AC in Tampa</title>
+<meta name="description" content="Website concept for Serge's Air Conditioning, Inc.: heating, ventilation and air conditioning for homes, schools and county facilities in Hillsborough County.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123f8a'/%3E%3Cpath d='M5 17 16 8l11 9M9 15v10h14V15M13 20h6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body data-direction="blueprint">
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice">Website concept by Clearform Studio for Serge's Air Conditioning, Inc. · not the live site</p>
+
+<header class="top">
+  <a class="brand" href="#main">Serge's Air Conditioning, Inc.</a>
+  <nav aria-label="Main">
+    <a href="#drawing">Drawing</a>
+    <a href="#services">Services</a>
+    <a href="#family">Family</a>
+    <a href="#area">Area</a>
+    <a class="navcall" href="tel:+18138756604"><span class="wide">(813) 875-6604</span><span class="narrow">Call</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="opening" aria-labelledby="h1" data-demo-interaction="system-drawing">
+  <div class="sheet">
+    <div class="intro">
+      <h1 id="h1">The Vazquez family has cooled Tampa since 1971.</h1>
+      <p class="lead">Heating, ventilation and air conditioning for a single home, a school or a county facility. When you call, you talk to the owners.</p>
+      <p class="acts"><a class="pill" href="#request">Prepare my request</a><a class="plain" href="tel:+18138756604">Call (813) 875-6604, day or night</a></p>
+    </div>
+
+    <div class="stage" id="drawing">
+      <div class="tabs" role="group" aria-label="Choose the building">
+        <button type="button" data-b="home" aria-pressed="true">A single home</button>
+        <button type="button" data-b="school" aria-pressed="false">A school</button>
+        <button type="button" data-b="county" aria-pressed="false">A county facility</button>
+      </div>
+      <svg id="cutaway" viewBox="0 0 1440 770" role="group" aria-label="Cutaway drawing of a home, a school and a county facility with their air conditioning parts. Each lettered part is a button.">
+        <defs>
+          <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V9" stroke="#fff" stroke-opacity=".45" stroke-width="1"/></pattern>
+        </defs>
+        <!-- ground -->
+        <path class="heavy" d="M0 690H1440"/>
+        <rect x="0" y="691" width="1440" height="12" fill="url(#hatch)"/>
+
+        <g class="bld" data-bld="home">
+          <path class="wash" d="M85 560 255 470 425 560H400V690H110V560Z"/>
+          <path class="heavy" d="M110 690V560M400 690V560M85 560 255 470 425 560ZM255 560V690"/>
+          <path class="thin" d="M98 562 255 479 412 562M150 545V526M190 545V505M325 545V508M365 545V529"/>
+          <!-- air handler and ducts in the attic -->
+          <rect class="equip" x="212" y="519" width="86" height="32" rx="3"/>
+          <path class="line" d="M212 528H142V564M212 542H156V564M298 528H352V564M298 542H338V564M134 566H164M330 566H360"/>
+          <path class="air" d="M141 574V583M157 574V583M337 574V586M353 574V586"/>
+          <!-- refrigerant line -->
+          <path class="pipe" d="M442 668H409V547H298"/>
+          <path class="pipe" d="M442 674H414V553H298"/>
+          <!-- outdoor unit -->
+          <rect class="equip" x="442" y="640" width="52" height="46" rx="4"/>
+          <path class="heavy" d="M436 688H500"/>
+          <path class="thin" d="M448 648V680M488 648V680M448 640V635H488V640"/>
+          <!-- furniture -->
+          <path class="thin" d="M125 690V662M125 676H215V690M125 668H146V676M280 690V668H372V690M272 668H380"/>
+          <path class="dim" d="M80 735H172M398 735H494M80 727V743M494 727V743"/>
+          <path class="leader" d="M255 462V519"/>
+          <text class="dimtext" x="285" y="740">A single home</text>
+          <text x="255" y="454">Air handler</text>
+          <text x="482" y="626">Outdoor unit</text>
+          <text x="180" y="634">Ducts</text>
+          <text x="328" y="650">Thermostat</text>
+          <g class="hot" data-part="A" role="button" tabindex="0" aria-label="A, outdoor unit, single home"><circle class="hit" cx="468" cy="663" r="30"/><circle class="dot" cx="468" cy="663" r="15"/><text x="468" y="668">A</text></g>
+          <g class="hot" data-part="B" role="button" tabindex="0" aria-label="B, air handler, single home"><circle class="hit" cx="255" cy="535" r="30"/><circle class="dot" cx="255" cy="535" r="15"/><text x="255" y="540">B</text></g>
+          <g class="hot" data-part="C" role="button" tabindex="0" aria-label="C, ducts, single home"><circle class="hit" cx="180" cy="602" r="30"/><circle class="dot" cx="180" cy="602" r="15"/><text x="180" y="607">C</text></g>
+          <g class="hot" data-part="D" role="button" tabindex="0" aria-label="D, thermostat, single home"><circle class="hit" cx="328" cy="617" r="30"/><circle class="dot" cx="328" cy="617" r="15"/><text x="328" y="622">D</text></g>
+        </g>
+
+        <g class="bld" data-bld="school">
+          <path class="wash" d="M570 480H960V690H570Z"/>
+          <path class="heavy" d="M570 690V480H960V690M560 480H970M570 530H960M765 530V690"/>
+          <rect class="equip" x="616" y="438" width="88" height="42" rx="3"/>
+          <rect class="equip" x="866" y="438" width="76" height="42" rx="3"/>
+          <path class="thin" d="M682 446V472M690 446V472M698 446V472M876 446V472M884 446V472M892 446V472M912 459a10 10 0 1 0 20 0a10 10 0 1 0-20 0M922 449V469M912 459H932"/>
+          <path class="line" d="M646 480V496H590V516H940V496H916V480M892 480V496H674V480M604 516V530M622 516V530M800 516V530M818 516V530M912 516V530M930 516V530"/>
+          <path class="air" d="M606 538V549M620 538V549M802 538V549M816 538V549M914 538V549M928 538V549"/>
+          <!-- board, clock, desks -->
+          <path class="thin" d="M590 590H720V636H590ZM598 602H660M598 612H690M598 622H640M735 566a10 10 0 1 0 20 0a10 10 0 1 0-20 0M745 566V560M745 566H750"/>
+          <path class="thin" d="M590 690V668H630V690M646 690V668H686V690M702 690V668H742V690M786 690V668H826V690M842 690V668H882V690M898 690V668H938V690"/>
+          <path class="dim" d="M560 735H658M872 735H970M560 727V743M970 727V743"/>
+          <text class="dimtext" x="765" y="740">A school</text>
+          <text class="start" x="714" y="464">Rooftop unit</text>
+          <text x="680" y="566">Duct run</text>
+          <text x="862" y="644">Thermostat</text>
+          <g class="hot" data-part="E" role="button" tabindex="0" aria-label="E, rooftop unit, school"><circle class="hit" cx="652" cy="459" r="30"/><circle class="dot" cx="652" cy="459" r="15"/><text x="652" y="464">E</text></g>
+          <g class="hot" data-part="F" role="button" tabindex="0" aria-label="F, duct run, school"><circle class="hit" cx="722" cy="506" r="30"/><circle class="dot" cx="722" cy="506" r="15"/><text x="722" y="511">F</text></g>
+          <g class="hot" data-part="G" role="button" tabindex="0" aria-label="G, thermostat, school"><circle class="hit" cx="862" cy="610" r="30"/><circle class="dot" cx="862" cy="610" r="15"/><text x="862" y="615">G</text></g>
+        </g>
+
+        <g class="bld" data-bld="county">
+          <path class="wash" d="M1050 200H1390V690H1050Z"/>
+          <path class="heavy" d="M1050 690V200H1390V690M1040 200H1400M1050 320H1390M1050 440H1390M1050 560H1390"/>
+          <path class="thin" d="M1040 192H1400V200M1050 326H1390M1050 446H1390M1050 566H1390"/>
+          <rect class="equip" x="1070" y="152" width="84" height="40" rx="3"/>
+          <rect class="equip" x="1180" y="152" width="70" height="40" rx="3"/>
+          <rect class="equip" x="1316" y="162" width="40" height="30" rx="3"/>
+          <path class="thin" d="M1138 160V184M1146 160V184M1192 172a9 9 0 1 0 18 0a9 9 0 1 0-18 0M1224 160V184M1232 160V184M1240 160V184M1326 177a10 10 0 1 0 20 0a10 10 0 1 0-20 0"/>
+          <!-- riser with branches -->
+          <path class="line" d="M1196 192V640M1234 192V640H1196M1196 218H1080V230H1196M1234 218H1350V230H1234M1234 338H1340V350H1234M1196 458H1080V470H1196M1234 578H1340V590H1234M1196 578H1080V590H1196"/>
+          <path class="air" d="M1090 238V249M1130 238V249M1280 238V249M1330 238V249M1290 358V369M1326 358V369M1090 478V489M1130 478V489M1090 598V609M1130 598V609M1290 598V609M1326 598V609"/>
+          <!-- outside air -->
+          <path class="line" d="M1050 362H1196M1050 388H1196M1036 356H1050V394H1036M1036 364H1050M1036 372H1050M1036 380H1050M1036 388H1050"/>
+          <!-- split system -->
+          <path class="pipe" d="M1356 180H1374V476H1360"/>
+          <rect class="equip" x="1296" y="466" width="64" height="18" rx="4"/>
+          <!-- desks, columns, door -->
+          <path class="thin" d="M1070 320V296H1120V320M1136 320V296H1184V320M1260 320V296H1310V320M1322 320V296H1372V320M1262 440V416H1312V440M1324 440V416H1374V440M1070 560V536H1120V560M1136 560V536H1184V560M1080 690V628H1180V690M1130 628V690M1074 628 1130 606 1186 628ZM1258 690V640H1286V690M1300 690V640H1328V690M1342 690V640H1370V690M1258 656H1286M1300 656H1328M1342 656H1370"/>
+          <path class="dim" d="M1040 735H1112M1328 735H1400M1040 727V743M1400 727V743"/>
+          <text class="dimtext" x="1220" y="740">A county facility</text>
+          <text x="1120" y="140">Rooftop units</text>
+          <text class="start" x="1262" y="398">Riser</text>
+          <text x="1122" y="416">Outside air</text>
+          <text x="1310" y="544">Split unit</text>
+          <g class="hot" data-part="H" role="button" tabindex="0" aria-label="H, rooftop units, county facility"><circle class="hit" cx="1104" cy="172" r="30"/><circle class="dot" cx="1104" cy="172" r="15"/><text x="1104" y="177">H</text></g>
+          <g class="hot" data-part="J" role="button" tabindex="0" aria-label="J, outside air, county facility"><circle class="hit" cx="1122" cy="375" r="30"/><circle class="dot" cx="1122" cy="375" r="15"/><text x="1122" y="380">J</text></g>
+          <g class="hot" data-part="K" role="button" tabindex="0" aria-label="K, supply riser, county facility"><circle class="hit" cx="1215" cy="393" r="30"/><circle class="dot" cx="1215" cy="393" r="15"/><text x="1215" y="398">K</text></g>
+          <g class="hot" data-part="L" role="button" tabindex="0" aria-label="L, split unit, county facility"><circle class="hit" cx="1310" cy="510" r="30"/><circle class="dot" cx="1310" cy="510" r="15"/><text x="1310" y="515">L</text></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="block" id="request">
+    <div class="cell part">
+      <p class="tag"><span id="pletter">D</span> <span id="pbuilding">A single home</span></p>
+      <h2 id="pname">Thermostat</h2>
+      <p id="pdoes">Tells the system when to cool and when to heat.</p>
+      <p class="hint">Tap another letter on the drawing to change the part. The drawing shows typical systems, not a past job.</p>
+    </div>
+    <div class="cell ask">
+      <fieldset id="kindset" hidden>
+        <legend>Which kind of building?</legend>
+        <div class="chips" id="kinds"></div>
+      </fieldset>
+      <fieldset>
+        <legend>What do you need?</legend>
+        <div class="chips" id="jobs">
+          <label><input type="radio" name="job" value="Repair" checked><span>Repair</span></label>
+          <label><input type="radio" name="job" value="Maintenance"><span>Maintenance</span></label>
+          <label><input type="radio" name="job" value="Replacement"><span>Replacement</span></label>
+          <label><input type="radio" name="job" value="New system"><span>New system</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>What do you notice?</legend>
+        <div class="chips" id="signs"></div>
+      </fieldset>
+    </div>
+    <div class="cell out">
+      <h3>Your request, ready to use</h3>
+      <div class="note" data-demo-output aria-live="polite"><p>Hello Serge's, I need a repair at a single home.</p><p>Part: thermostat (D).</p><p>My name, address and best number:</p></div>
+      <p class="acts"><button type="button" class="pill" id="copy">Copy request</button><a class="plain" href="tel:+18138756604">Call and read it out</a></p>
+      <p class="status" id="status" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section class="paper services" id="services" aria-labelledby="hs">
+  <div class="wrap">
+    <h2 id="hs">No job is too small or too large</h2>
+    <div class="homes">
+      <h3>For homes</h3>
+      <dl>
+        <div><dt>New systems</dt><dd>Installed from scratch. The estimate is free.</dd></div>
+        <div><dt>Replacements</dt><dd>The old system out, a new one in.</dd></div>
+        <div><dt>Repairs</dt><dd>All makes and models, whoever put it in.</dd></div>
+        <div><dt>Maintenance</dt><dd>All makes and models, to keep a working system working.</dd></div>
+      </dl>
+    </div>
+    <div class="commercial">
+      <h3>For offices, retail, schools and government buildings</h3>
+      <div class="pair">
+        <figure>
+          <svg viewBox="0 0 320 200" role="img" aria-label="Diagram of a rooftop system: one box on the roof feeds ducts below.">
+            <path class="ih" d="M20 96H300M40 96V184M280 96V184M20 184H300"/>
+            <rect class="ie" x="110" y="44" width="100" height="44" rx="4"/>
+            <path class="il" d="M112 88V96M208 88V96M132 96V116H64V132H256V116H188V96M78 132V142M104 132V142M216 132V142M242 132V142"/>
+            <path class="il" d="M124 66a14 14 0 1 0 28 0a14 14 0 1 0-28 0M138 52V80M124 66H152M172 54V78M182 54V78M192 54V78"/>
+            <path class="ia" d="M91 148V166M84 160 91 168 98 160M229 148V166M222 160 229 168 236 160"/>
+            <text x="160" y="30">One box, on the roof</text>
+          </svg>
+          <figcaption><strong>Rooftop systems</strong> Cooling, fan and controls sit together on the roof. Ducts carry the air down.</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 320 200" role="img" aria-label="Diagram of a split system: an indoor unit and an outdoor unit joined by pipes through the wall.">
+            <path class="ih" d="M40 44V184M180 44V184M30 44H190M20 184H300"/>
+            <rect class="ie" x="106" y="66" width="62" height="24" rx="5"/>
+            <rect class="ie" x="222" y="126" width="60" height="52" rx="5"/>
+            <path class="il" d="M238 152a14 14 0 1 0 28 0a14 14 0 1 0-28 0M252 138V166M238 152H266M168 76H202V146H222M168 82H196V152H222M216 180H288"/>
+            <path class="ia" d="M118 98V118M111 112 118 120 125 112M144 98V118M137 112 144 120 151 112"/>
+            <text x="160" y="28">Two halves, one pipe run</text>
+          </svg>
+          <figcaption><strong>Split systems</strong> One half indoors, one half outside, joined by a pair of pipes.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="family" id="family" aria-labelledby="hf">
+  <div class="wrap">
+    <h2 id="hf">Two generations, one standard</h2>
+    <div class="spans">
+      <div class="span s1">
+        <p class="year">1971</p>
+        <div class="rule" aria-hidden="true"></div>
+        <p><strong>Sergio L. Vazquez</strong> founds the company. It is still family owned and operated.</p>
+      </div>
+      <div class="span s2">
+        <p class="year">1987</p>
+        <div class="rule" aria-hidden="true"></div>
+        <p><strong>John Vazquez</strong>, his son, starts working beside him. John is a state certified mechanical contractor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper steps" id="steps" aria-labelledby="hw">
+  <div class="wrap">
+    <h2 id="hw">From your call to a finished job</h2>
+    <ol>
+      <li><h3>Mark the part</h3><p>Use the drawing, or just describe the problem. You get a short request you can copy.</p></li>
+      <li><h3>Talk to an owner</h3><p>Phone day or night. You reach the family, not a call center.</p></li>
+      <li><h3>Agree the work</h3><p>A new installation starts with a free estimate, so you know the cost before you decide.</p></li>
+      <li><h3>Get it done</h3><p>Installed, replaced, repaired or maintained by a state licensed, bonded and insured company.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="paper papers" id="papers" aria-labelledby="hp">
+  <div class="wrap">
+    <h2 id="hp">For your purchasing file</h2>
+    <p class="intro2">Schools and county offices need paperwork before work starts. This is what Serge's holds.</p>
+    <ul class="held">
+      <li>State licensed, bonded &amp; insured</li>
+      <li>Certified MBE</li>
+      <li>State certified mechanical contractor: John Vazquez</li>
+    </ul>
+    <div class="supply">
+      <h3>To be supplied by the client</h3>
+      <p>License number, MBE certificate and proof of insurance, ready to download here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="ha">
+  <div class="wrap">
+    <div class="areatext">
+      <h2 id="ha">Tampa, Brandon and the rest of Hillsborough County</h2>
+      <p>Our shop is at 1755 W. Hillsborough Ave., on the avenue that shares the county's name. We work out from there.</p>
+    </div>
+    <svg viewBox="0 0 640 470" role="img" aria-label="Schematic map: the shop on West Hillsborough Avenue in Tampa, Brandon to the south-east, and the county line around both.">
+      <path class="wash" d="M70 40H590V430H190L214 372 250 330 236 292 206 268 190 300 160 296 146 236 96 214 70 180Z"/>
+      <path class="county" d="M70 40H590V430H190L214 372 250 330 236 292 206 268 190 300 160 296 146 236 96 214 70 180Z"/>
+      <path class="thin" d="M92 236 134 252 146 306M170 318 206 296 218 312 190 356 166 420M70 212 104 240M150 330 178 350"/>
+      <path class="heavy" d="M70 150H590"/>
+      <path class="thin" d="M252 150V262M252 262 330 292 590 300M252 262 300 430M400 150V430M252 204H590"/>
+      <path class="leader" d="M226 150V84"/>
+      <circle class="pin" cx="226" cy="150" r="10"/>
+      <circle class="town" cx="268" cy="236" r="6"/>
+      <circle class="town" cx="440" cy="296" r="6"/>
+      <text class="big start" x="284" y="242">Tampa</text>
+      <text class="big start" x="456" y="334">Brandon</text>
+      <text x="226" y="76">Our shop</text>
+      <text class="start" x="376" y="134">Hillsborough Ave.</text>
+      <text class="start" x="420" y="412">County line</text>
+      <text x="110" y="458">Not to scale</text>
+    </svg>
+  </div>
+</section>
+
+<section class="paper questions" id="questions" aria-labelledby="hq">
+  <div class="wrap">
+    <h2 id="hq">Before you call</h2>
+    <div class="qa">
+      <details open><summary>Who picks up the phone?</summary><p>One of the owners. Serge's is run by the Vazquez family and does not use a call center.</p></details>
+      <details><summary>Can I call at night?</summary><p>Yes. The number is the same day or night: (813) 875-6604.</p></details>
+      <details><summary>Is the estimate free?</summary><p>On new installations, yes. For a repair, ask about the cost when you call.</p></details>
+      <details><summary>Will you work on a system you didn't install?</summary><p>Yes. We repair and maintain all makes and models.</p></details>
+      <details><summary>Do you take on schools and government buildings?</summary><p>Yes. We work on rooftop and split systems for both, and we are a certified MBE.</p></details>
+      <details><summary>Do you come out to Brandon?</summary><p>Yes, and to the rest of Hillsborough County.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="hc">
+  <div class="wrap">
+    <h2 id="hc">Talk to the owners</h2>
+    <a class="phone" href="tel:+18138756604">(813) 875-6604</a>
+    <dl>
+      <div><dt>Phone hours</dt><dd>Day or night, 24/7</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:sergesair@yahoo.com">sergesair@yahoo.com</a></dd></div>
+      <div><dt>Shop</dt><dd>1755 W. Hillsborough Ave., Tampa</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p>Serge's Air Conditioning, Inc. State licensed, bonded &amp; insured.</p>
+    <p>Website concept prepared by Clearform Studio as a proposal. Not affiliated with Serge's Air Conditioning, Inc. and not its live website.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

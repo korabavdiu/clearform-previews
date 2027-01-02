@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin Creative Landscaping — landscape design and build in Austin, Texas</title>
+<meta name="description" content="Website concept for Austin Creative Landscaping: stone, steel and native gardens from South Austin to the Hill Country.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e1e8d8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2324301f'/%3E%3Cpath d='M16 26C13 20 13 12 16 5c3 7 3 15 0 21zM15 26C9 23 5 18 4 11c6 3 10 8 11 15zM17 26c6-3 10-8 11-15-6 3-10 8-11 15z' fill='%23cfc2ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-direction="service-map">
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice">Website concept by Clearform Studio for Austin Creative Landscaping · not the live site</p>
+
+<!-- shared drawing symbols -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="blade" d="M0 0C-7-14-6-34 0-48C6-34 7-14 0 0Z"/>
+    <g id="agave"><use href="#blade"/><use href="#blade" transform="rotate(36)"/><use href="#blade" transform="rotate(72)"/><use href="#blade" transform="rotate(108)"/><use href="#blade" transform="rotate(144)"/><use href="#blade" transform="rotate(180)"/><use href="#blade" transform="rotate(216)"/><use href="#blade" transform="rotate(252)"/><use href="#blade" transform="rotate(288)"/><use href="#blade" transform="rotate(324)"/></g>
+    <g id="agave-side"><use href="#blade" transform="rotate(-78)"/><use href="#blade" transform="rotate(78)"/><use href="#blade" transform="rotate(-54) scale(1.1)"/><use href="#blade" transform="rotate(54) scale(1.1)"/><use href="#blade" transform="rotate(-28) scale(1.25)"/><use href="#blade" transform="rotate(28) scale(1.25)"/><use href="#blade" transform="scale(1.4)"/></g>
+    <path id="grass" fill="none" d="M0 0C-4-30-18-52-44-60M0 0C-3-38-12-66-28-84M0 0C-1-40-4-72-8-98M0 0C2-40 6-70 14-94M0 0C4-36 14-62 34-78M0 0C5-28 20-48 48-54"/>
+    <g id="tree"><path d="M0-52C14-60 30-52 34-40C50-36 58-20 52-6C60 8 52 26 38 30C34 46 16 54 2 48C-12 56-30 50-36 36C-52 32-60 14-52 0C-58-16-48-32-34-36C-30-50-14-58 0-52Z"/><path fill="none" d="M0 0L0-34M0 0L30-18M0 0L32 16M0 0L4 34M0 0L-26 24M0 0L-36-6M0 0L-20-28"/><circle r="4"/></g>
+    <pattern id="stones" width="74" height="56" patternUnits="userSpaceOnUse">
+      <rect width="74" height="56" fill="#59614f"/>
+      <g fill="#c3c9b9"><ellipse cx="17" cy="14" rx="16" ry="11"/><ellipse cx="53" cy="12" rx="18" ry="10" fill="#aab3a0"/><ellipse cx="36" cy="33" rx="15" ry="10" fill="#d8dccf"/><ellipse cx="0" cy="38" rx="16" ry="11" fill="#b5bda9"/><ellipse cx="74" cy="38" rx="16" ry="11" fill="#b5bda9"/><ellipse cx="17" cy="56" rx="13" ry="7" fill="#cdd2c3"/><ellipse cx="55" cy="54" rx="16" ry="7"/><ellipse cx="17" cy="0" rx="13" ry="4" fill="#cdd2c3"/></g>
+    </pattern>
+    <pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0H22M0 0V22" stroke="#2b3326" stroke-width="2.4" fill="none"/></pattern>
+    <pattern id="turf" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M3 5V1M10 12V8M7 9V6M13 4V2" stroke="#5d7a48" stroke-width="1.4"/></pattern>
+  </defs>
+</svg>
+
+<main id="main">
+
+<section class="hero" id="map" data-demo-interaction="coverage-check" aria-labelledby="h-map" data-zone="">
+  <div class="top">
+    <a class="brand" href="#map"><svg viewBox="-50 -72 100 76" aria-hidden="true"><use href="#agave-side"/></svg><span>Austin Creative Landscaping</span></a>
+    <a class="btn small" href="#contact">Book a free consultation</a>
+  </div>
+  <div class="mapbox">
+    <div class="map">
+      <svg id="terrain" viewBox="0 0 1440 760" role="img" aria-label="Illustrated map: Hill Country contour lines in the west, the Colorado River, and the streets of South Austin below it">
+        <defs>
+          <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="#fff"/><stop offset=".72" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <mask id="m-hills"><rect width="1440" height="760" fill="url(#fade)"/></mask>
+          <radialGradient id="r-city"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+          <mask id="m-south"><ellipse cx="1160" cy="330" rx="310" ry="190" fill="url(#r-city)"/></mask>
+          <mask id="m-north"><ellipse cx="1190" cy="140" rx="280" ry="210" fill="url(#r-city)"/></mask>
+          <clipPath id="c-south"><path id="cp-south" d="M860 260H1440V760H860Z"/></clipPath>
+          <clipPath id="c-north"><path id="cp-north" d="M860 0H1440V260H860Z"/></clipPath>
+        </defs>
+        <g mask="url(#m-hills)"><path id="contours" d="M0 90C160 40 300 120 420 70S660 40 760 0"/><path id="contours-major" d="M0 150C160 100 300 180 420 130S660 100 800 60"/></g>
+        <g mask="url(#m-north)"><g clip-path="url(#c-north)"><path id="grid-north" d="M900 60L1440 0M900 120L1440 60"/></g></g>
+        <g mask="url(#m-south)"><g clip-path="url(#c-south)"><path id="grid-south" d="M900 360L1440 300M900 420L1440 360"/></g></g>
+        <g mask="url(#m-hills)"><path class="road" d="M1290-10C1262 90 1250 180 1226 268S1170 440 1120 560"/><path class="road" d="M1010-10C1030 80 1000 150 1012 236S960 400 900 520"/></g>
+        <path id="river" d="M0 150C200 210 400 120 600 200S900 270 1100 260S1300 300 1440 290"/>
+      </svg>
+      <span class="pin"><i></i>Austin, Texas</span>
+      <button class="zone z-hill" type="button" data-area="the Hill Country" aria-pressed="false">Hill Country</button>
+      <button class="zone z-south" type="button" data-area="South Austin" aria-pressed="false">South Austin</button>
+    </div>
+  </div>
+  <div class="hero-copy">
+    <h1 id="h-map">Stone, steel and native gardens, from South Austin to the Hill Country.</h1>
+    <p class="lede">Abe Bruce founded this family business in 2008. We draw the plan, lay the stone, fabricate the steel and plant the natives.</p>
+    <div class="check">
+      <form id="area-form" autocomplete="off">
+        <label for="place">Tap the map, or type your town or ZIP</label>
+        <div class="field"><input id="place" name="place" type="text" maxlength="40" placeholder="e.g. South Austin"><button class="btn" type="submit">Check</button></div>
+      </form>
+      <div class="answer" data-demo-output aria-live="polite"><strong>Do we work where you are?</strong> <span>Pick a side of the river and see.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="h-plan">
+  <div class="plan-head">
+    <h2 id="h-plan">Start your plan on paper</h2>
+    <p>Every project of ours gets a scaled plan. Yours can start as a sketch: tap what you want and it goes in the yard.</p>
+  </div>
+  <figure class="sheet">
+    <svg id="yard" viewBox="0 0 900 640" role="img" aria-label="Sketch plan of a yard seen from above; the features you pick are drawn in">
+      <rect class="lot" x="14" y="14" width="872" height="612" rx="6"/>
+      <g class="house"><path d="M250 34H650V204H250Z"/><path d="M250 34L335 119H565L650 34M250 204L335 119M650 204L565 119"/></g>
+      <g data-f="Artificial turf"><path fill="#c9d8b5" d="M262 392C330 356 520 362 584 396C622 420 604 506 548 520C470 540 330 536 278 512C230 490 222 416 262 392Z"/><path fill="url(#turf)" d="M262 392C330 356 520 362 584 396C622 420 604 506 548 520C470 540 330 536 278 512C230 490 222 416 262 392Z"/></g>
+      <g data-f="Patios &amp; decks"><path fill="#e3d6c3" d="M280 204H620V338H280Z"/><path d="M280 223H620M280 242H620M280 261H620M280 280H620M280 299H620M280 318H620" stroke-width="1.2"/></g>
+      <g data-f="Hill Country stone" fill="#dcd9c4"><path d="M284 346L322 342L330 362L300 372L280 364Z"/><path d="M252 366L276 370L290 384L262 392L240 384Z"/><path d="M214 390L238 388L250 402L230 422L206 412Z"/><path d="M190 420L222 428L224 452L196 456L182 440Z"/><path d="M184 462L216 460L226 484L200 496L180 484Z"/><path d="M194 502L226 492L240 514L218 530L196 524Z"/><path d="M226 536L250 520L276 536L262 552L234 552Z"/><path d="M344 344L378 342L372 358L342 360Z"/></g>
+      <g data-f="Pool-scaping"><path fill="#eceadf" d="M652 356C690 316 800 318 836 362C868 404 842 446 812 470C800 520 740 556 690 528C642 500 668 460 656 430C646 404 634 380 652 356Z"/><path fill="#b9d2d6" d="M670 370C702 338 792 340 820 374C844 406 822 434 796 456C786 500 740 532 702 512C666 490 688 458 676 428C668 404 654 390 670 370Z"/><path fill="none" d="M706 392C724 382 744 402 764 390M716 452C730 444 746 460 760 450" stroke-width="1.6"/><g fill="#8fa77c"><use href="#agave" transform="translate(852 470) scale(.45)"/><use href="#agave" transform="translate(838 520) scale(.55)"/><use href="#agave" transform="translate(630 480) scale(.4)"/></g></g>
+      <g data-f="Pergolas"><path fill="#cdb497" fill-opacity=".55" d="M462 214H606V330H462Z"/><path fill="none" d="M462 214H606V330H462ZM476 208V336M494 208V336M512 208V336M530 208V336M548 208V336M566 208V336M584 208V336" stroke-width="3"/></g>
+      <g data-f="Outdoor kitchens"><path fill="#fafbf7" d="M290 214H424V244H320V326H290Z"/><path fill="none" d="M338 220H378V238H338ZM346 220V238M354 220V238M362 220V238M370 220V238"/><circle cx="402" cy="229" r="8" fill="none"/><path fill="none" d="M296 268H314V294H296Z"/></g>
+      <g data-f="Custom gabion"><rect x="270" y="556" width="390" height="38" fill="url(#stones)"/><rect x="270" y="556" width="390" height="38" fill="url(#mesh)"/><rect x="270" y="556" width="390" height="38" fill="none" stroke-width="3"/></g>
+      <g data-f="Cor-Ten steel"><path fill="none" stroke="#97583a" stroke-width="8" stroke-linecap="round" d="M392 356C470 352 552 364 594 388C636 416 616 514 554 530C470 550 326 546 270 522"/></g>
+      <g data-f="Custom planters"><g fill="#b98a6c"><path d="M632 222H676V266H632ZM632 278H676V322H632ZM222 222H266V266H222Z"/></g><g fill="#8fa77c"><use href="#agave" transform="translate(654 244) scale(.4)"/><use href="#agave" transform="translate(654 300) scale(.4)"/><use href="#agave" transform="translate(244 244) scale(.4)"/></g></g>
+      <g data-f="Native plants" fill="#a9be95"><use href="#tree" transform="translate(110 110) scale(1.45)"/><use href="#tree" transform="translate(782 130) scale(1.6)"/><use href="#tree" transform="translate(94 540) scale(1.1)"/><g fill="#8fa77c"><use href="#agave" transform="translate(90 250) scale(.8)"/><use href="#agave" transform="translate(150 306) scale(.65)"/><use href="#agave" transform="translate(82 360) scale(.7)"/><use href="#agave" transform="translate(136 424) scale(.55)"/><use href="#agave" transform="translate(800 268) scale(.6)"/><use href="#agave" transform="translate(738 264) scale(.45)"/></g></g>
+      <g data-f="Irrigation" fill="none"><path stroke="#2f6d7d" stroke-width="3" stroke-dasharray="10 7" d="M218 180H40V600H250M40 330H176M660 180H866V580H700"/><g stroke="#2f6d7d" stroke-width="2"><path d="M176 330m-26 0a26 26 0 0 1 52 0M40 450m0-26a26 26 0 0 1 0 52M866 300m0-26a26 26 0 0 0 0 52"/></g><g fill="#2f6d7d" stroke="none"><circle cx="176" cy="330" r="6"/><circle cx="40" cy="450" r="6"/><circle cx="866" cy="300" r="6"/><circle cx="218" cy="180" r="6"/></g></g>
+      <g data-f="Landscape lighting" stroke="none"><g fill="#f0cf62" fill-opacity=".5"><circle cx="236" cy="354" r="26"/><circle cx="164" cy="478" r="26"/><circle cx="440" cy="542" r="26"/><circle cx="624" cy="352" r="26"/><circle cx="716" cy="70" r="26"/></g><g fill="#24301f"><circle cx="236" cy="354" r="6"/><circle cx="164" cy="478" r="6"/><circle cx="440" cy="542" r="6"/><circle cx="624" cy="352" r="6"/><circle cx="716" cy="70" r="6"/></g></g>
+    </svg>
+    <figcaption>A sketch to talk over, not one of our finished projects.</figcaption>
+  </figure>
+  <div class="key">
+    <h3 id="h-key">What goes in?</h3>
+    <div class="chips" role="group" aria-labelledby="h-key" id="chips"></div>
+    <div class="msg">
+      <h3>Your message to us</h3>
+      <p id="message" class="message">Hi Abe, I’d like to book a free consultation.</p>
+      <div class="msg-act"><button type="button" class="btn" id="copy">Copy message</button><span id="copied" role="status"></span></div>
+      <p class="fine">Paste it into an email to <a href="mailto:aclscaping@gmail.com">aclscaping@gmail.com</a>. This page sends nothing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ground" id="ground" aria-labelledby="h-ground">
+  <div class="ground-head">
+    <h2 id="h-ground">We know what your garden is up against.</h2>
+    <p>We’ve built in Central Texas clay, caliche and summer heat since 2008. So the ground gets a say in the design.</p>
+  </div>
+  <div class="cut">
+    <svg viewBox="0 0 1440 620" role="img" aria-label="Cutaway drawing: a gabion planter with a steel frame and timber cap, planted with agave and grasses, standing on clay with caliche below">
+      <path fill="#e1e8d8" d="M0 330C90 262 190 286 300 246S520 268 640 232S900 262 1040 216S1310 246 1440 196V360H0Z"/>
+      <circle cx="960" cy="92" r="46" fill="#f0cf62"/>
+      <g stroke="#24301f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="#6f5b49" d="M214 336C226 290 220 250 196 212L212 206C224 226 234 236 238 246C246 226 262 214 280 204L290 214C262 238 250 280 262 336Z"/>
+        <path fill="#8fa77c" d="M92 200C62 176 84 132 122 134C128 96 182 80 212 104C240 70 302 82 312 118C356 112 386 150 360 184C376 214 336 236 308 220C284 240 250 232 238 216C214 236 176 234 164 214C138 230 100 226 92 200Z"/>
+        <path fill="#fafbf7" d="M1130 336V150H1440V336Z"/><path fill="#cdb497" d="M1090 156L1210 60H1440V156Z"/><path fill="#e1e8d8" d="M1190 196H1280V276H1190ZM1235 196V276M1190 236H1280"/>
+        <path fill="#b98a6c" d="M1000 278H1086V334H1000Z"/><use href="#grass" transform="translate(1043 278) scale(.95)"/>
+        <g fill="none" stroke="#5d7a48"><use href="#grass" transform="translate(600 188)"/><use href="#grass" transform="translate(764 188) scale(1.1)"/></g>
+        <g fill="#a9be95"><use href="#agave-side" transform="translate(530 188) scale(1.05)"/><use href="#agave-side" transform="translate(684 188) scale(1.2)"/><use href="#agave-side" transform="translate(850 188)"/></g>
+        <rect x="480" y="204" width="420" height="130" fill="url(#stones)"/><rect x="480" y="204" width="420" height="130" fill="url(#mesh)"/>
+        <rect x="480" y="204" width="420" height="130" fill="none" stroke="#97583a" stroke-width="10"/>
+        <rect x="464" y="184" width="452" height="22" rx="3" fill="#cdb497"/>
+      </g>
+      <path fill="#7d6350" d="M0 334H1440V462C1330 484 1240 446 1110 466S870 490 740 462S480 452 360 474S110 452 0 470Z"/>
+      <path fill="none" stroke="#5d4738" stroke-width="3" stroke-linecap="round" d="M96 336L110 372L98 404M420 336L410 366L424 392L416 420M948 336L960 368L950 396M1210 336L1200 376L1216 410M1370 336L1380 366"/>
+      <path fill="#e4dfcb" d="M0 470C110 452 240 492 360 474S610 434 740 462S980 486 1110 466S1330 484 1440 462V620H0Z"/>
+      <g fill="#cbc5ad"><path d="M80 520L130 506L160 536L120 560L84 548Z"/><path d="M262 552L316 536L350 566L300 588Z"/><path d="M380 508L420 498L440 524L404 536Z"/><path d="M760 520L806 502L842 530L808 556L770 548Z"/><path d="M900 566L960 548L984 580L930 598Z"/><path d="M1060 510L1102 500L1124 526L1082 540Z"/><path d="M1220 552L1290 530L1322 566L1262 590Z"/><path d="M640 572L684 562L700 588L656 600Z"/></g>
+      <g class="cutlabel"><text x="470" y="412" fill="#fff">Clay</text><text x="470" y="566" fill="#24301f">Caliche</text></g>
+    </svg>
+  </div>
+  <dl class="against">
+    <div><dt>Heat, above</dt><dd>Our designers are native plant specialists and twice Grow Green certified.</dd></div>
+    <div><dt>Clay, at the surface</dt><dd>Heavy when wet, cracked when dry. Walls and patios are planned for it.</dd></div>
+    <div><dt>Caliche, when you dig</dt><dd>Pale, chalky and hard. We’d rather talk about it on the first walk than on digging day.</dd></div>
+  </dl>
+</section>
+
+<section class="trades" id="trades" aria-labelledby="h-trades">
+  <div class="trades-head"><h2 id="h-trades">Designers, plant people, masons and steel fabricators. One team.</h2></div>
+  <article class="t1">
+    <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="240" height="300" fill="#fafbf7"/><g fill="none" stroke="#24301f" stroke-width="2"><path d="M30 40H210V130H150V200H30Z"/><path d="M30 60H140M30 80H140M30 100H140M30 120H140" stroke-width="1"/><path d="M30 224H210M30 216V232M150 216V232M210 216V232" stroke="#5537c0" stroke-width="2.5"/><path d="M150 130L210 200" stroke-dasharray="6 6"/></g><g fill="#a9be95" stroke="#24301f" stroke-width="3"><use href="#tree" transform="translate(180 170) scale(.6)"/></g><path d="M40 270L150 246L156 258L46 282L32 280Z" fill="#cdb497" stroke="#24301f" stroke-width="2"/></svg>
+    <div><h3>Landscape design</h3><p>Initial consultation and digital landscape plans, residential and commercial.</p></div>
+  </article>
+  <article class="t2">
+    <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="240" height="300" fill="#c9d8b5"/><g fill="#8fa77c" stroke="#24301f" stroke-width="1.6"><use href="#agave" transform="translate(70 80) scale(1.6)"/><use href="#agave" transform="translate(190 160) rotate(14) scale(1.8)"/><use href="#agave" transform="translate(60 230) rotate(8) scale(1.5)"/><use href="#agave" transform="translate(180 290) scale(1.1)"/><use href="#agave" transform="translate(200 24) scale(.9)"/></g></svg>
+    <div><h3>Plants and turf</h3><p>Native gardens, custom planters, pool-scaping and artificial turf.</p></div>
+  </article>
+  <article class="t3">
+    <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="240" height="300" fill="#8a8672"/><g fill="#e4dfcb"><path d="M-6-6H74L82 52L40 74L-6 60Z"/><path d="M84-6H170L160 46L92 52Z" fill="#d3cdb5"/><path d="M180-6H246V70L196 82L170 48Z"/><path d="M-6 70L38 84L50 140L-6 156Z" fill="#d3cdb5"/><path d="M50 82L90 62L160 56L186 88L170 140L62 142Z"/><path d="M196 92L246 80V168L200 176L180 142Z" fill="#cbc5ad"/><path d="M-6 166L52 150L84 154L92 212L30 226L-6 214Z"/><path d="M94 152L170 150L192 182L176 226L104 214Z" fill="#cbc5ad"/><path d="M202 186L246 178V262L190 256L186 228Z"/><path d="M-6 224L28 236L98 222L108 306H-6Z" fill="#d3cdb5"/><path d="M108 224L178 236L182 262L170 306H118Z"/><path d="M192 266L246 272V306H180Z" fill="#cbc5ad"/></g></svg>
+    <div><h3>Hardscaping</h3><p>Hill Country stone: patios, walkways, retaining walls and outdoor kitchens. Pergolas and decks too.</p></div>
+  </article>
+  <article class="t4">
+    <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="240" height="300" fill="url(#stones)"/><rect width="240" height="300" fill="url(#mesh)"/><path d="M0 0H240V46H0ZM0 0H34V300H0Z" fill="#97583a"/><g fill="#6b3b25"><circle cx="17" cy="23" r="5"/><circle cx="17" cy="120" r="5"/><circle cx="17" cy="220" r="5"/><circle cx="120" cy="23" r="5"/><circle cx="215" cy="23" r="5"/></g></svg>
+    <div><h3>Steel and gabion</h3><p>Cor-Ten steel, and gabion: wire cages packed with stone, custom built as walls and planters.</p></div>
+  </article>
+  <p class="also">Irrigation and landscape lighting come from the same team, on the same plan.</p>
+</section>
+
+<section class="steps" id="steps" aria-labelledby="h-steps">
+  <h2 id="h-steps">It starts with a walk, not a catalog.</h2>
+  <ol>
+    <li><h3>We walk your property</h3><p>You show us the slope, the shade and the spot nothing grows.</p><p class="get">You get a free consultation.</p></li>
+    <li><h3>We talk about living outdoors</h3><p>Big dinners, quiet mornings, kids, dogs, a pool.</p><p class="get">You get a design built around your land, life and budget.</p></li>
+    <li><h3>We put it on paper</h3><p>A plan drawn to scale, before anyone digs.</p><p class="get">You get something to mark up and argue with.</p></li>
+    <li><h3>One team builds it</h3><p>From the first sketch to the last plant in the ground.</p><p class="get">You get one crew to talk to.</p></li>
+  </ol>
+</section>
+
+<section class="proof" id="proof" aria-labelledby="h-proof">
+  <figure>
+    <svg viewBox="0 0 375 300" role="img" aria-label="Five hundred dots, fifty of them highlighted">
+      <defs><pattern id="dot" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7.5" cy="7.5" r="4.4" fill="#73846a"/></pattern><pattern id="dot2" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7.5" cy="7.5" r="5.6" fill="#cfc2ff"/></pattern></defs>
+      <rect width="375" height="270" fill="url(#dot)"/><rect y="270" width="375" height="30" fill="url(#dot2)"/>
+    </svg>
+    <figcaption>500 dots, one for each completed project. The 50 bright ones stand for the five-star reviews.</figcaption>
+  </figure>
+  <div class="proof-copy">
+    <h2 id="h-proof">500+ completed projects since 2008</h2>
+    <p>And 50+ five-star homeowner reviews.</p>
+    <ul>
+      <li>Founded and owned by Abe Bruce</li>
+      <li>Family owned, 18+ years in business</li>
+      <li>Twice Grow Green certified designers</li>
+    </ul>
+    <p class="supply"><strong>To be supplied by the client:</strong> insurance details, certificate dates and photos of finished work.</p>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="h-area">
+  <h2 id="h-area">Down from the hills, up to the river</h2>
+  <div class="profile">
+    <svg viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path fill="#c9d8b5" d="M0 120C70 60 130 40 210 84S330 150 400 96S520 20 610 70S730 190 820 196S930 226 960 232L980 262H1040L1056 236C1160 226 1300 232 1440 226V300H0Z"/><path fill="#b9d2d6" d="M971 248H1048L1040 262H980Z"/><path fill="none" stroke="#24301f" stroke-width="2.5" vector-effect="non-scaling-stroke" d="M0 120C70 60 130 40 210 84S330 150 400 96S520 20 610 70S730 190 820 196S930 226 960 232L980 262H1040L1056 236C1160 226 1300 232 1440 226"/></svg>
+  </div>
+  <div class="places">
+    <div><h3>Hill Country</h3><p>Homes and commercial sites. Slopes are where retaining walls and custom gabion earn their keep.</p></div>
+    <div><h3>South Austin</h3><p>Homes and commercial sites south of the river.</p></div>
+    <div class="else"><h3>Somewhere else?</h3><p>Email us the address and we’ll tell you if we can take it on.</p></div>
+  </div>
+</section>
+
+<section class="faq" id="questions" aria-labelledby="h-faq">
+  <h2 id="h-faq">Asked before the first walk</h2>
+  <div class="qs">
+    <details open><summary>My yard is mostly caliche. Can anything grow?</summary><p>We’re native plant specialists and know caliche firsthand. We look at your ground on the first walk, before anything is drawn.</p></details>
+    <details><summary>Is the consultation really free?</summary><p>Yes. It’s how every project begins.</p></details>
+    <details><summary>What is a gabion?</summary><p>A wire cage packed with stone. We build custom ones, and we fabricate steel ourselves.</p></details>
+    <details><summary>Do you design it, build it, or both?</summary><p>Both. We’re a design/build firm, so the people who draw the plan answer for the build.</p></details>
+    <details><summary>Do you only work on homes?</summary><p>No. We take residential and commercial work across South Austin and the Hill Country.</p></details>
+    <details><summary>What will it cost?</summary><p>It depends on your ground and your list. Bring your budget to the walk, because the design is built around it.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div>
+    <h2 id="h-contact">Ask us over for a walk.</h2>
+    <p>The consultation is free. Tell us where the property is and what you’d like on the plan.</p>
+    <p class="mail"><a href="mailto:aclscaping@gmail.com">aclscaping@gmail.com</a></p>
+    <a class="btn" href="#plan">Write my message</a>
+  </div>
+  <dl>
+    <div><dt>Ask for</dt><dd>Abe Bruce, owner</dd></div>
+    <div><dt>Where</dt><dd>South Austin and the Hill Country</dd></div>
+    <div><dt>Phone, hours and street address</dt><dd>To be supplied by the client</dd></div>
+  </dl>
+</section>
+</main>
+
+<nav class="legend" aria-label="Main">
+  <a href="#map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16C6 6 11 18 22 6M2 21C8 12 13 22 22 12"/></svg>Map</a>
+  <a href="#plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H21V13H14V20H3Z"/></svg>Plan</a>
+  <a href="#trades"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H21V20H3ZM9 4V20M15 4V20M3 9H21M3 15H21"/></svg>Trades</a>
+  <a href="#questions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 21C6 19 4 14 4 9C9 11 12 15 12 21C12 15 15 11 20 9C20 14 18 19 12 21M12 11C9 8 10 5 12 2C14 5 15 8 12 11"/></svg>Questions</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C6 15 5 12 5 9A7 7 0 0 1 19 9C19 12 18 15 12 22Z"/></svg>Contact</a>
+</nav>
+
+<footer>
+  <p>© 2026 Austin Creative Landscaping · Family owned · Austin, Texas</p>
+  <p>Website concept prepared by Clearform Studio as a proposal. Not affiliated with Austin Creative Landscaping and not its live website.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
